@@ -7,7 +7,7 @@ import pandas as pd
 # Load the trained model
 def load_model():
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    model_path = os.path.join(base_dir, "models", "best_model.pkl")
+    model_path = os.path.join(base_dir,"best_model.pkl")
 
     if not os.path.exists(model_path):
         raise FileNotFoundError("Model file not found!")
